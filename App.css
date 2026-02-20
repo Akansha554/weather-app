@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #f5f7fa, #e4ecf7);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.logo {
+  color: #0a5bd3;
+  font-weight: bold;
+}
+
+.nav-links span {
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.signin {
+  background: #0a5bd3;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.search-container input {
+  width: 400px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #0a5bd3;
+  font-size: 16px;
+}
+
+.search-container button {
+  margin-left: 10px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #0a5bd3;
+  color: white;
+  cursor: pointer;
+}
+
+.weather-card {
+  margin: 50px auto;
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.error {
+  text-align: center;
+  color: red;
+  margin-top: 20px;
+}
+@media (max-width: 600px) {
+  .search-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-container input {
+    width: 90%;
+  }
+
+  .weather-card {
+    width: 90%;
+  }
+}
